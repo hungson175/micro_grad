@@ -1,0 +1,20 @@
+[project]
+name = "micro-grad"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "graphviz>=0.21",
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "pip>=25.2",
+    "torch>=2.8.0",
+    "torchaudio>=2.8.0",
+    "torchvision>=0.23.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "micrograd",
+]
